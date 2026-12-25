@@ -1,50 +1,49 @@
 <h1 align="center">Jawira Portugal</h1>
 
-### My GitHub stats
-
-![jawira's GitHub Stats](https://readme-stats-github.pages.dev/api?username=jawira&theme=shadow)
-
-![Top Languages](https://readme-stats-github.pages.dev/api/top-langs?username=jawira&theme=shadow)
-
----
-
-### Languages and tools I use
-
-<div>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/python/python-original-wordmark.svg" alt="Python" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/php/php-original.svg" alt="PHP" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/symfony/symfony-original-wordmark.svg" alt="Symfony" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/doctrine/doctrine-original-wordmark.svg" alt="Doctrine ORM" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/docker/docker-original-wordmark.svg" alt="Docker" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/gitlab/gitlab-original-wordmark.svg" alt="Gitlab CI/CD" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/javascript/javascript-original.svg" alt="Javascript" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/vuejs/vuejs-original-wordmark.svg" alt="Vue.js" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/debian/debian-original-wordmark.svg" alt="Debian" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/postgresql/postgresql-original-wordmark.svg" alt="PostgreSQL" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/jupyter/jupyter-original-wordmark.svg" alt="Jupyter Notebook" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/nginx/nginx-original.svg" alt="Nginx" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/selenium/selenium-original.svg" alt="Selenium" width="32"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/refs/heads/master/icons/cucumber/cucumber-plain-wordmark.svg" alt="Cucumber" width="32"/>
-</div>
-
----
+Senior Software Engineer with over a decade of experience building, automating
+and running business applications.<br>
+I work across **DevOps & infrastructure engineering**, **Backend development**,
+and **AI integration**.
 
 ### Certifications and training
 
 <a href="https://credly.com/users/jawira">
-  <img src="https://credly-img.tugal.be/badges.svg?user=jawira"/>
+  <img src="https://credly-img.tugal.be/badges.svg?user=jawira" alt="Credly certification badges"/>
 </a>
 
----
+### Technologies I use
 
-### Codewars rank
+| Area                        | Technologies                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| **Infrastructure & DevOps** | <img src="images/docker.svg" alt="Docker" title="Docker" width="40"/> <img src="images/docker-compose.png" alt="Docker Compose" title="Docker Compose" height="40"/> <img src="images/traefik.svg" alt="Traefik" title="Traefik" width="40"/> <img src="images/nginx.svg" alt="Nginx" title="Nginx" width="40"/> <img src="images/ansible.svg" alt="Ansible" title="Ansible" width="40"/> <img src="images/debian.svg" alt="Debian" title="Debian" width="40"/> <img src="images/gitlab.svg" alt="GitLab CI/CD" title="GitLab CI/CD" width="40"/> <img src="images/githubactions.svg" alt="GitHub Actions" title="GitHub Actions" width="40"/> <img src="images/watchtower.svg" alt="Watchtower" title="Watchtower" width="40"/>                                                                                                                                                                                                                             |
+| **AI**                      | <picture><source media="(prefers-color-scheme: dark)" srcset="images/langchain-light.svg"><img src="images/langchain.svg" alt="LangChain" title="LangChain" width="40"/></picture> <img src="images/n8n.svg" alt="n8n" title="n8n" width="40"/> <picture><source media="(prefers-color-scheme: dark)" srcset="images/ollama-light.svg"><img src="images/ollama.svg" alt="Ollama" title="Ollama" height="40"/></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="images/llamacpp-light.svg"><img src="images/llamacpp.svg" alt="llama.cpp" title="llama.cpp" width="40"/></picture> <img src="images/vllm.svg" alt="vLLM" title="vLLM" width="40"/> <img src="images/qdrant.svg" alt="Qdrant" title="Qdrant" height="40"/> <img src="images/open-webui.svg" alt="Open WebUI" title="Open WebUI" width="40"/>                                                                                                                            |
+| **Languages**               | <img src="images/php.svg" alt="PHP" title="PHP" width="40"/> <img src="images/python.svg" alt="Python" title="Python" width="40"/> <img src="images/javascript.svg" alt="JavaScript" title="JavaScript" width="40"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| **Backend & CMS**           | <img src="images/symfony.svg" alt="Symfony" title="Symfony" width="40"/> <img src="images/doctrine.svg" alt="Doctrine ORM" title="Doctrine ORM" width="40"/> <img src="images/drupal.svg" alt="Drupal" title="Drupal" width="40"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| **Frontend**                | <img src="images/vuejs.svg" alt="Vue.js" title="Vue.js" width="40"/> <img src="images/css.svg" alt="CSS" title="CSS" width="40"/> <img src="images/sass.svg" alt="Sass" title="Sass" width="40"/> <img src="images/bootstrap.svg" alt="Bootstrap" title="Bootstrap" width="40"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| **Databases**               | <img src="images/postgresql.svg" alt="PostgreSQL" title="PostgreSQL" width="40"/> <img src="images/mysql.svg" alt="MySQL" title="MySQL" width="40"/> <img src="images/sqlite.svg" alt="SQLite" title="SQLite" width="40"/> <img src="images/valkey.svg" alt="Valkey" title="Valkey" width="40"/>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| **Testing & quality**       | <img src="images/phpunit.svg" alt="PHPUnit" title="PHPUnit" height="32"/> <picture><source media="(prefers-color-scheme: dark)" srcset="images/behat-light.svg"><img src="images/behat.svg" alt="Behat" title="Behat" height="40"/></picture> <img src="images/cypress.svg" alt="Cypress" title="Cypress" width="40"/> <img src="images/selenium.svg" alt="Selenium" title="Selenium" width="40"/> <img src="images/cucumber.svg" alt="Cucumber" title="Cucumber" width="40"/> <img src="images/postman.svg" alt="Postman" title="Postman" width="40"/> <img src="images/sonarqube.svg" alt="SonarQube" title="SonarQube" width="40"/>                                                                                                                                                                                                                                                                                                                       |
+| **Tooling & docs**          | <img src="images/composer.svg" alt="Composer" title="Composer" width="40"/> <img src="images/phing.svg" alt="Phing" title="Phing" width="40"/> <img src="images/git.svg" alt="Git" title="Git" width="40"/> <picture><source media="(prefers-color-scheme: dark)" srcset="images/github-light.svg"><img src="images/github.svg" alt="GitHub" title="GitHub" width="40"/></picture> <img src="images/phpstorm.svg" alt="PhpStorm" title="PhpStorm" width="40"/> <img src="images/vscode.svg" alt="VS Code" title="VS Code" width="40"/> <picture><source media="(prefers-color-scheme: dark)" srcset="images/xdebug-light.svg"><img src="images/xdebug.svg" alt="Xdebug" title="Xdebug" height="32"/></picture> <img src="images/plantuml.svg" alt="PlantUML" title="PlantUML" width="40"/> <img src="images/mkdocs.svg" alt="MkDocs" title="MkDocs" height="40"/> <img src="images/jupyter.svg" alt="Jupyter Notebook" title="Jupyter Notebook" width="40"/> |
+
+### Featured open-source projects
+
+| Project                                                                          | What it does                                  | Usage                                                                                                                                                                    |
+|----------------------------------------------------------------------------------|-----------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| [**case-converter**](https://github.com/jawira/case-converter)                   | Convert strings between 13 naming conventions | ![Downloads](https://img.shields.io/packagist/dt/jawira/case-converter) ![Stars](https://img.shields.io/github/stars/jawira/case-converter?style=flat)                   |
+| [**plantuml-encoding**](https://github.com/jawira/plantuml-encoding)             | PlantUML text encoding functions for PHP      | ![Downloads](https://img.shields.io/packagist/dt/jawira/plantuml-encoding) ![Stars](https://img.shields.io/github/stars/jawira/plantuml-encoding?style=flat)             |
+| [**plantuml-client**](https://github.com/jawira/plantuml-client)                 | Convert PlantUML diagrams into images         | ![Downloads](https://img.shields.io/packagist/dt/jawira/plantuml-client) ![Stars](https://img.shields.io/github/stars/jawira/plantuml-client?style=flat)                 |
+| [**doctrine-diagram-bundle**](https://github.com/jawira/doctrine-diagram-bundle) | Symfony bundle that generates DB diagrams     | ![Downloads](https://img.shields.io/packagist/dt/jawira/doctrine-diagram-bundle) ![Stars](https://img.shields.io/github/stars/jawira/doctrine-diagram-bundle?style=flat) |
+| [**emoji-catalog**](https://github.com/jawira/emoji-catalog)                     | Access 3,950+ emojis as PHP class constants   | ![Downloads](https://img.shields.io/packagist/dt/jawira/emoji-catalog) ![Stars](https://img.shields.io/github/stars/jawira/emoji-catalog?style=flat)                     |
+| [**sanitizer**](https://github.com/jawira/sanitizer)                             | Sanitize objects declaratively                | ![Downloads](https://img.shields.io/packagist/dt/jawira/sanitizer) ![Stars](https://img.shields.io/github/stars/jawira/sanitizer?style=flat)                             |
+
+### GitHub & Codewars
+
+<img src="https://readme-stats-github.pages.dev/api?username=jawira&theme=shadow" alt="jawira's GitHub stats" height="165"/>
+<img src="https://readme-stats-github.pages.dev/api/top-langs?username=jawira&theme=shadow&layout=compact" alt="Top languages" height="165"/>
 
 [![Codewars](https://www.codewars.com/users/jawira/badges/large)](https://www.codewars.com/users/jawira)
 
----
-
-### Developer life
-
-<div>
-  <img width=300 src="https://i.imgflip.com/4fykb2.jpg" alt="meme">
-</div>
+<details>
+<summary>Developer life</summary>
+<br>
+<img width="300" src="images/developer-meme.jpg" alt="meme">
+</details>

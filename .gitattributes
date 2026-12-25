@@ -1,0 +1,12 @@
+# .gitattributes
+
+# Linux
+* text=auto eol=lf
+
+# Windows
+*.bat   text eol=crlf
+*.cmd   text eol=crlf
+
+# Binary
+*.phar  binary
+*.png   binary
